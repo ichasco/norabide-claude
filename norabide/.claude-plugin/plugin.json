@@ -1,0 +1,12 @@
+{
+  "name": "norabide",
+  "displayName": "Norabide",
+  "version": "1.0.0",
+  "description": "Plan trips, stays, things to do, tickets, luggage and expenses in Norabide, your travel app.",
+  "author": {
+    "name": "Norabide",
+    "url": "https://norabide.net"
+  },
+  "homepage": "https://norabide.net",
+  "license": "MIT"
+}

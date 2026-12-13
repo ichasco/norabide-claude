@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "norabide": {
+      "type": "http",
+      "url": "https://norabide.net/mcp"
+    }
+  }
+}

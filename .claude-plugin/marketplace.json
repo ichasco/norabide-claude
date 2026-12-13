@@ -1,0 +1,15 @@
+{
+  "name": "norabide",
+  "owner": {
+    "name": "Norabide",
+    "url": "https://norabide.net"
+  },
+  "description": "Norabide, your travel app, in Claude.",
+  "plugins": [
+    {
+      "name": "norabide",
+      "source": "./norabide",
+      "description": "Plan trips, stays, things to do, tickets, luggage and expenses in Norabide."
+    }
+  ]
+}
